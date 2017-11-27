@@ -1,8 +1,4 @@
-
 <html>
-<title>
-Install Serg Unicorn GV Hat (gray yellow light blue piiza)kc Pink floweremojii </title>
- 
 <body>
 <h1> Welcome to setting up your Wifi controlled Led Awesome Hat </h1>
 
